@@ -82,7 +82,7 @@
     <!-- The address the site is published at.  PreTeXt builds the QR codes   -->
     <!-- and links that the PDF prints for videos and interactives from it;    -->
     <!-- without it they held bare page names that a phone cannot open.        -->
-    <baseurl href="https://mahmadi-ops.github.io/M13-Mehdi/"/>
+    <baseurl href="https://mahmadi-ops.github.io/M13-W27/"/>
     <!-- Google Analytics 4 (anonymous visit counts).  One property covers   -->
     <!-- every book on mahmadi-ops.github.io; reports split them by path.    -->
     <analytics google-gst="G-HLPGGP7XJ2"/>

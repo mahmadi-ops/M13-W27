@@ -1,8 +1,22 @@
 # Claude workflow — MATH 13 course notes (PreTeXt book)
 
-This repo is the MATH 13 (Multivariable Calculus, SCU) course-notes book,
-published to https://mahmadi-ops.github.io/M13-Mehdi/ by the GitHub Action on
-every push to `main`. Page filenames on the site come from the `xml:id` of
+This repo is the MATH 13 (Multivariable Calculus, SCU) course-notes book
+for **Winter 2027**, published to https://mahmadi-ops.github.io/M13-W27/ by
+the GitHub Action on every push to `main`. It started (Dec 2026) as a copy
+of `mahmadi-ops/M13-Mehdi`, the Fall 2026 book, which stays live at its own
+address; the rest of this file still names the Fall repos where it
+describes the shared workflow. For Winter 2027 the companions are
+`mahmadi-ops/MATH13-Syllabus-Winter2027` and
+`mahmadi-ops/M13-W27-Skeletal-Notes`, and the Posting Desk panel still
+targets the Fall repos until it is switched over.
+
+Winter 2027 starts with every lecture section unposted (run
+`scripts/desk_action.py unpost-notes` on all twenty topics), so the book
+shows only the front matter and the placeholder chapter
+`ch-coming-soon.ptx`; each section is posted with
+`scripts/desk_action.py post-notes <key>` after it is covered in class.
+`publication/publication.ptx`'s `baseurl` was changed to the new address,
+the one change made to `publication/` for the move. Page filenames on the site come from the `xml:id` of
 each chunked division (e.g. `section-conics.html`).
 
 Do **not** reorganize the book: no renaming files, no moving sections, no
