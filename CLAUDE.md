@@ -16,8 +16,10 @@ shows only the front matter and the placeholder chapter
 `ch-coming-soon.ptx`; each section is posted with
 `scripts/desk_action.py post-notes <key>` after it is covered in class.
 `publication/publication.ptx`'s `baseurl` was changed to the new address,
-the one change made to `publication/` for the move. Page filenames on the site come from the `xml:id` of
-each chunked division (e.g. `section-conics.html`).
+the one change made to `publication/` for the move.
+
+Page filenames on the site come from the `xml:id` of each chunked
+division (e.g. `section-conics.html`).
 
 Do **not** reorganize the book: no renaming files, no moving sections, no
 changing `publication/`, `project.ptx`, or the chapter order in
