@@ -21,6 +21,31 @@ the one change made to `publication/` for the move.
 Page filenames on the site come from the `xml:id` of each chunked
 division (e.g. `section-conics.html`).
 
+## PDFs (Winter 2027 only)
+
+At the instructor's request (Dec 2026) this book can be downloaded as a
+PDF, whole or one section at a time, like the Winter skeletal notes; the
+Fall books are unchanged. `.github/workflows/pretext-deploy.yml` runs
+`scripts/build-site.sh`, which builds the web book as before, then the
+existing `print` target of `project.ptx` (left untouched), copies the PDF
+to `output/web/math13-course-notes.pdf`, and runs
+`scripts/split_section_pdfs.py`, which cuts it into
+`output/web/section-pdfs/<section id>.pdf` and writes
+`section-pdfs/sections.json`, mapping every page of a section to its file.
+
+- Sections do **not** start on a new page here (the instructor's choice,
+  unlike the skeletal notes), so on a page two sections share, each
+  section's file blanks out the other's part. The first section of a
+  chapter keeps the chapter heading and introduction.
+- `assets/custom.js` adds a **Book PDF** button to the navbar and, on a
+  section's pages (its subsections included), a **Section PDF** button
+  before it, each only when its file exists.
+- The PDF never blocks posting: if the print build fails, or LaTeX reports
+  an error, the web book deploys without PDFs and the log says why; the
+  split skips, with a warning, anything it cannot line up.
+- Only posted sections are in the PDF, so a section's file appears on the
+  deploy that posts it and goes when it is unposted.
+
 Do **not** reorganize the book: no renaming files, no moving sections, no
 changing `publication/`, `project.ptx`, or the chapter order in
 `source/main.ptx` beyond what the workflows below require (adding or
